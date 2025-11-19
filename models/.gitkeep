@@ -1,0 +1,30 @@
+# AI Models Directory
+
+Place your TensorFlow.js model files here.
+
+## Model Structure
+
+A typical TensorFlow.js model consists of:
+- model.json - Model architecture and metadata
+- group1-shard1of1.bin - Model weights (may be multiple shards)
+
+## Loading Models
+
+Models in this directory will be packaged with the application.
+They can be loaded in the code using:
+
+```javascript
+const model = await tf.loadLayersModel('models/your-model/model.json');
+```
+
+## Model Guidelines
+
+- Keep models optimized for size (compress if possible)
+- Test models thoroughly before deployment
+- Document model versions and changes
+- Include model metadata and license information
+
+## Placeholder
+
+This directory is currently empty. The application uses a demo model
+for demonstration purposes. Add your trained models here for production use.

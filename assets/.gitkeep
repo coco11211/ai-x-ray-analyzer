@@ -1,0 +1,28 @@
+# Assets Directory
+
+Place application assets here:
+
+- icon.ico - Application icon for Windows
+- icon.png - Application icon (PNG format)
+- splash.png - Splash screen (optional)
+- Other image assets
+
+## Icon Requirements
+
+For Windows 11:
+- Format: ICO or PNG
+- Size: 256x256 pixels minimum
+- Recommended: Multiple sizes in ICO (16, 32, 48, 64, 128, 256)
+
+## Creating Icons
+
+You can use tools like:
+- GIMP (free)
+- Photoshop
+- Online converters (png2ico.com)
+- Icon workshop tools
+
+## Placeholder
+
+This .gitkeep file ensures the directory is tracked by git even when empty.
+You can delete this file once you add actual assets.
